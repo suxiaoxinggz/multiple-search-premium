@@ -10,8 +10,8 @@ This guide will help you install and configure the Multiple Search MCP server fo
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/multiple-search-mcp.git
-   cd multiple-search-mcp
+   git clone https://github.com/suxiaoxinggz/multiple-search-premium.git
+   cd multiple-search-premium
    ```
 
 2. Create a virtual environment and install dependencies:
@@ -30,14 +30,14 @@ This guide will help you install and configure the Multiple Search MCP server fo
 ## 3. Configuring AI Clients
 
 Below are the configurations for mainstream AI coding assistants. 
-**Important**: Replace `/path/to/multiple-search-mcp` with the **absolute path** to your cloned repository, and replace `<YOUR_API_KEY>` with your actual API keys.
+**Important**: Replace `/path/to/multiple-search-premium` with the **absolute path** to your cloned repository, and replace `<YOUR_API_KEY>` with your actual API keys.
 
 ### 3.1 Claude Code
 
 Run the following command globally in your terminal:
 
 ```bash
-claude mcp add -s user multiple-search -e FIRECRAWL_API_KEYS=<YOUR_API_KEY> -e TAVILY_API_KEYS=<YOUR_API_KEY> -e BRAVE_API_KEYS=<YOUR_API_KEY> -e SEARXNG_BASE_URL=http://localhost:8888 -- /path/to/multiple-search-mcp/venv/bin/python /path/to/multiple-search-mcp/mcp_server.py
+claude mcp add -s user multiple-search -e FIRECRAWL_API_KEYS=<YOUR_API_KEY> -e TAVILY_API_KEYS=<YOUR_API_KEY> -e BRAVE_API_KEYS=<YOUR_API_KEY> -e SEARXNG_BASE_URL=http://localhost:8888 -- /path/to/multiple-search-premium/venv/bin/python /path/to/multiple-search-premium/mcp_server.py
 ```
 
 ### 3.2 Cursor / CLINE
@@ -49,11 +49,11 @@ Edit your CLINE MCP settings file:
 {
   "mcpServers": {
     "multiple-search": {
-      "command": "/path/to/multiple-search-mcp/venv/bin/python",
+      "command": "/path/to/multiple-search-premium/venv/bin/python",
       "args": [
-        "/path/to/multiple-search-mcp/mcp_server.py"
+        "/path/to/multiple-search-premium/mcp_server.py"
       ],
-      "cwd": "/path/to/multiple-search-mcp",
+      "cwd": "/path/to/multiple-search-premium",
       "env": {
         "FIRECRAWL_API_KEYS": "<YOUR_API_KEY>",
         "TAVILY_API_KEYS": "<YOUR_API_KEY>",
@@ -75,11 +75,11 @@ Edit your OpenCode configuration: `~/.config/opencode/config.json`
     "multiple-search": {
       "type": "local",
       "enabled": true,
-      "command": "/path/to/multiple-search-mcp/venv/bin/python",
+      "command": "/path/to/multiple-search-premium/venv/bin/python",
       "args": [
-        "/path/to/multiple-search-mcp/mcp_server.py"
+        "/path/to/multiple-search-premium/mcp_server.py"
       ],
-      "cwd": "/path/to/multiple-search-mcp",
+      "cwd": "/path/to/multiple-search-premium",
       "env": {
         "FIRECRAWL_API_KEYS": "<YOUR_API_KEY>",
         "TAVILY_API_KEYS": "<YOUR_API_KEY>",
@@ -99,11 +99,11 @@ Edit your Claude Desktop configuration: `~/Library/Application Support/Claude/cl
 {
   "mcpServers": {
     "multiple-search": {
-      "command": "/path/to/multiple-search-mcp/venv/bin/python",
+      "command": "/path/to/multiple-search-premium/venv/bin/python",
       "args": [
-        "/path/to/multiple-search-mcp/mcp_server.py"
+        "/path/to/multiple-search-premium/mcp_server.py"
       ],
-      "cwd": "/path/to/multiple-search-mcp",
+      "cwd": "/path/to/multiple-search-premium",
       "env": {
         "FIRECRAWL_API_KEYS": "<YOUR_API_KEY>",
         "TAVILY_API_KEYS": "<YOUR_API_KEY>",
