@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Custom installation and secrets
+INSTALL.md
+.env
+docker/settings.yml
+~/.config/opencode/config.json
+
+# IDEs
+.idea/
+.vscode/
+.cursor/
